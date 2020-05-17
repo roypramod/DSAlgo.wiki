@@ -1,11 +1,16 @@
 Resources :
 
 http://geeksforgeek.com/
+
 https://leetcode.com/
+
 https://www.codechef.com/
+
 https://www.byte-by-byte.com/tag/easy/
 
 https://www.linkedin.com/pulse/my-guide-preparing-google-technical-interview-anthony-mays/
 
-AlgoExpert: https://www.algoexpert.io/product
+http://www.algorist.com/
+
+https://www.algoexpert.io/product
 
