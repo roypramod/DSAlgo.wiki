@@ -1,9 +1,8 @@
 Resources :
-Free:
+
+http://geeksforgeek.com/
 https://leetcode.com/
 https://www.codechef.com/
 
-
-Paid:
 AlgoExpert: https://www.algoexpert.io/product
 
