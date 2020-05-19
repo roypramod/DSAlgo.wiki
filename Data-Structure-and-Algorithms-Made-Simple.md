@@ -14,3 +14,6 @@ http://www.algorist.com/
 
 https://www.algoexpert.io/product
 
+
+Mathematics for Computer Science - By Eric Lehman and Tom Leighton
+
